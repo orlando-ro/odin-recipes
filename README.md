@@ -1,0 +1,1 @@
+This is a project from The Odin Project foundations, html foundations course where the things learned will be used on a recipes website.
